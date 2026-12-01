@@ -136,6 +136,6 @@ tools/            validator, routing lint, sync for the generated parts of each 
 
 Built May to October 2026 in a private repository with personal notes and configuration, initially published as a cleaned two-commit snapshot. Subsequent changes, their reasons and the review that prompted them are listed in [CHANGELOG.md](CHANGELOG.md).
 
-## License
+## Copyright
 
-MIT, Kevin Madden, 2026. See [LICENSE](LICENSE). All examples, fixtures and test phrases are fictional or synthetic.
+Copyright Kevin Madden. All rights reserved. Shared for viewing as portfolio work. No license is granted to use, copy or modify. All examples, fixtures and test phrases are fictional or synthetic.

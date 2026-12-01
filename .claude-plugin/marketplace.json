@@ -10,7 +10,7 @@
       "source": "./",
       "description": "Ten general-purpose Claude Code skills for agent workflows.",
       "author": { "name": "Kevin Madden" },
-      "license": "MIT",
+      "license": "UNLICENSED",
       "keywords": ["claude-code", "skills", "agents", "hooks"]
     }
   ]

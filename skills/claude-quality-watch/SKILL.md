@@ -1,7 +1,7 @@
 ---
 name: claude-quality-watch
 description: "Do NOT use when the operator asked for support or validation only, asked for a best guess, already engaged with the specifics of an output, or is asking about maintaining these skills (\"audit the skills\"). Use when Claude's own output may be drifting: agreeing turn after turn without pushback, paraphrasing the operator with added content (\"that's not what I meant\", \"I didn't say that\"), code that uses an import, method or endpoint not checked against the installed package or its docs, confident claims about current versions, files or API behavior that were not verified, a direction Claude pushed that the operator never chose (\"how did we end up here\"), quick approval of a long output, or an explicit ask (\"push back on me\", \"play devil's advocate\")."
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Claude quality watch

@@ -1,7 +1,7 @@
 ---
 name: decision-discipline
 description: "Do NOT use in time-critical moments, for trivial choices, when the decision is already documented this session, or when the operator says to skip the check. Use at decision moments: a substantive call being made (\"let's go with\", \"the decision is\"), three or more options with no pick, a trade-off left unnamed, a one-way versus two-way door question, deliberation going in circles (\"I keep going back and forth\"), a new initiative with no kill criteria, a declined opportunity worth recording, or a question that may not be the real question."
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Decision-discipline watch

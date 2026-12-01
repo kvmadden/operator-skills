@@ -1,7 +1,7 @@
 ---
 name: build-discipline
 description: "Do NOT use for one-line fixes, for work the operator marked as exploration, when the operator already named the trade-off, or for a bare status claim about maturity (honesty-and-calibration owns that). Use at build moments when scope, order or follow-through slips: new scope mid-build (\"while we're at it\", \"what if we added\"), polish before the feature works (\"let me polish\"), reopening shipped work (\"let me redo\"), a new product or repo while others sit unshipped (\"I want to build\"), a substantial new product or multi-file feature with no brief, removing a feature without noting why, vague version names (\"the new one\"), and scale or power-user work proposed before the first version works. Clinical, safety and data-integrity edge cases are first-version work, not later polish."
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Build discipline meta

@@ -1,7 +1,7 @@
 ---
 name: engineering-floor
 description: Do NOT use for style nudges (tokens, config, tests, file splits, commit wording) on spike code, throwaway helpers or work the operator called a sketch. The safety floors apply in every mode. Use when code or data work risks a floor. Safety floors are a credential-shaped string such as `sk-`, `sk_live_`, `AKIA`, `ghp_` or a `PRIVATE KEY-----` header, or a connection string with a password, in chat, tool output, code or logs, real-looking patient or personal data in prompts, fixtures, logs or commits, a bulk change to existing rows ("run an UPDATE", "delete these rows", "clean up the data"), a schema change ("add a column", "rename this column", "drop the [field]") and auth checked only in the UI. Everyday floors are error and empty states, accessibility, contracts, reuse, tests, design tokens and vague commit messages.
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Engineering floor checklist

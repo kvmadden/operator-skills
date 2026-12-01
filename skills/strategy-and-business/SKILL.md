@@ -1,7 +1,7 @@
 ---
 name: strategy-and-business
 description: "Do NOT use for implementation questions, creative taste questions, relationship work, compliance or legal questions, or exploration where ideas come first. Use when the operator evaluates a product, initiative or spend through a business lens: defensibility (\"what's the moat\"), unit economics before scaling (\"let's scale this\"), costs and returns, market demand versus product quality, talent pipeline and succession, recurring subscriptions, cost versus investment, or treating a vendor as a pure transaction."
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Strategy and business umbrella

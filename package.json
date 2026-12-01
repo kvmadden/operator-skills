@@ -13,7 +13,7 @@
     "sync:precedence": "node tools/sync-skills.mjs",
     "lint:shell": "shellcheck -x hooks/*.sh evals/cases/*/scaffold.sh"
   },
-  "license": "MIT",
+  "license": "UNLICENSED",
   "engines": {
     "node": ">=20"
   },

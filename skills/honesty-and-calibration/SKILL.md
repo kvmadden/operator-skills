@@ -1,7 +1,7 @@
 ---
 name: honesty-and-calibration
 description: "Do NOT use during a solo run, when the operator already named the gap and has a plan, for routine work-status updates, for low-stakes remarks, or when the dismissed option is unsafe and needs no strongest case. Use when a claim and the evidence diverge: a product called stable, shipped, live or v1 with no outside user named, a gap between stated priority and actual effort across weeks, an option dismissed without its strongest case (\"that's a bad idea\"), or the operator asks what they are avoiding (\"what am I avoiding\")."
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Honesty and calibration meta

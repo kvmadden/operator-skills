@@ -1,7 +1,7 @@
 ---
 name: claude-usage-discipline
 description: "Do NOT use during a solo run, when the operator already engaged the question this session, or when re-prompts are converging on an answer. Use when Claude itself is being used poorly: the wrong channel for the task, a question Claude is the wrong source for (one person's private view, a patient-specific clinical decision, a legal or financial ruling, a values choice), Claude time crowding out other thinking, a long session losing quality, an arc that just finished (\"starting a new chat\", \"moving on to\"), a stray idea to park before a reset (\"note to self\", \"don't let me forget\"), an expensive session starting, a prompt worth keeping, or a third re-ask of the same question (\"let me try again\")."
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Claude usage discipline

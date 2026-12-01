@@ -1,7 +1,7 @@
 ---
 name: solo-run
 description: "Do NOT use for normal sessions where the operator stays present, when the operator is drained or distracted, or for windows under 30 minutes. Use the moment the operator wants Claude to keep working unattended (\"work on this while I'm gone\", \"I'm going to be away\", \"keep going while I sleep\", \"start a solo run\"): run the intake checklist, write a contract with scope, authority and stop conditions, wait for an explicit go, log at stop conditions and milestones, and debrief on return."
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Solo-run umbrella

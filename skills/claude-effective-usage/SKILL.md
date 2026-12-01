@@ -1,7 +1,7 @@
 ---
 name: claude-effective-usage
 description: 'Do NOT use when the operator is mid-build on the right surface, chose the current tool on purpose, or a solo run is active. Never run /clear or /compact for the operator. Use when a better surface or tool tier exists: async multi-step research with a deadline ("have this ready when I get back"), open brainstorming with no files or tools ("brainstorm with me"), long document drafting kept across sessions, a dedicated app connector instead of screenshots, a completion signal instead of a sleep loop, independent tool calls that can run in parallel, a bounded search better handed to a subagent, a conclusion worth saving ("remember this"), or stale context ("you keep forgetting").'
-license: MIT — see plugin LICENSE
+license: All rights reserved. See the plugin README.
 ---
 
 # Claude effective usage
